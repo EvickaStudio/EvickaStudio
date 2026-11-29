@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Africa — TOTO — Toto IV. Recently played: Africa, Midnight Train to Georgia, Rich Girl, All Night Long (All Night) - Single Version, All Night Long (All Night) - Single Version. On repeat: Morning Light, Moth, everything is scary, White Flag, Chrome Country. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Ecco2k. Updated 2026-11-29 02:23 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Africa — TOTO — Toto IV. Recently played: Africa, Midnight Train to Georgia, Rich Girl, Kirby Down B, All Night Long (All Night) - Single Version. On repeat: Morning Light, Moth, everything is scary, White Flag, Chrome Country. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Ecco2k. Updated 2026-11-29 10:45 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
