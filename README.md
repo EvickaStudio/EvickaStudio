@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: smile — VenesiaWorld — smile. Recently played: no pressure, fireflies, decay, All Night Long (All Night) - Single Version, F*CKING STAR. On repeat: Morning Light, Moth, everything is scary, White Flag, Chrome Country. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Ecco2k. Updated 2026-11-30 09:31 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: no airbags we die like real men — Tommy Fleece — audio stars. Recently played: no airbags we die like real men, she wolf, Beacon 002, Unabomber, Sears Tower. On repeat: Morning Light, Moth, everything is scary, White Flag, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score]. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Ecco2k. Updated 2026-11-30 22:53 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
