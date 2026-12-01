@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: no airbags we die like real men — Tommy Fleece — audio stars. Recently played: no airbags we die like real men, she wolf, Beacon 002, Unabomber, Sears Tower. On repeat: Morning Light, Moth, everything is scary, White Flag, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score]. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Ecco2k. Updated 2026-11-30 22:53 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: night or day — hateoryx — night or day. Recently played: night or day, night or day, night or day, night or day, night or day. On repeat: Morning Light, Moth, everything is scary, White Flag, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score]. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Ecco2k. Updated 2026-12-01 11:22 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
