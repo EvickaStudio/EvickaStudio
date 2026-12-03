@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: the now now and never — what is your name? — the now now and never. Recently played: Cage Girl / Camgirl, Love In The Time Of Lexapro, seraphim ii, We Are the Music Makers, Long Long Silk Bridge. On repeat: Morning Light, everything is scary, White Flag, Moth, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score]. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Ecco2k. Updated 2026-12-02 09:14 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: economics of war — Levi Ryan — operation wandering soul. Recently played: economics of war, egobaby, Club Amour (Intro) (feat. iKeda, The Femcels), swallow, Expression On Your Face - Robyn Remix. On repeat: Morning Light, everything is scary, White Flag, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score], Across the Sea. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Ecco2k. Updated 2026-12-03 11:37 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
