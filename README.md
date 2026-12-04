@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Bequem — makko — Leb es oder lass es 2. Recently played: Bequem, Happy Ending, throat, Ptolemy, bodyguard. On repeat: Morning Light, everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score], White Flag, Across the Sea. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Ecco2k. Updated 2026-12-04 07:23 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: All Night Long (All Night) - Single Version — Lionel Richie — Back To Front. Recently played: through - Remastered, Denk nicht an mich, Tek It, Young, Symphonia IX. On repeat: Morning Light, everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score], White Flag, Across the Sea. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Ecco2k. Updated 2026-12-04 16:11 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
