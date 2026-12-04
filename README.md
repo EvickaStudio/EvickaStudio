@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: economics of war — Levi Ryan — operation wandering soul. Recently played: economics of war, egobaby, Club Amour (Intro) (feat. iKeda, The Femcels), swallow, Expression On Your Face - Robyn Remix. On repeat: Morning Light, everything is scary, White Flag, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score], Across the Sea. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Ecco2k. Updated 2026-12-03 11:37 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Bequem — makko — Leb es oder lass es 2. Recently played: Bequem, Happy Ending, throat, Ptolemy, bodyguard. On repeat: Morning Light, everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score], White Flag, Across the Sea. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Ecco2k. Updated 2026-12-04 07:23 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
