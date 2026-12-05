@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Look at the beautiful stars — ALFANI.X — Look at the beautiful stars. Recently played: Look at the beautiful stars, All Of The Lights, Gorgeous, Devil In A New Dress, Life Is Beautiful - Cover. On repeat: Morning Light, everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score], Across the Sea, White Flag. Top artists: Die drei ???, Bassvictim, Bladee, Tigers Jaw, Ecco2k. Updated 2026-12-04 23:14 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Look at the beautiful stars — ALFANI.X — Look at the beautiful stars. Recently played: Look at the beautiful stars, All Of The Lights, Gorgeous, Devil In A New Dress, Life Is Beautiful - Cover. On repeat: Morning Light, everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score], Across the Sea, White Flag. Top artists: Die drei ???, Bassvictim, Bladee, Tigers Jaw, Ecco2k. Updated 2026-12-05 04:22 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
