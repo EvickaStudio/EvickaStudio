@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: Coming Around — Kkoki — Coming Around. Recently played: lol &amp; xd, Our House, maybach tears, The Sky Thats Between Us, riding it + DJmegan23 flip. On repeat: Morning Light, everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score], Across the Sea, THE WAY HOME. Top artists: Die drei ???, Bassvictim, Bladee, Tigers Jaw, Ecco2k. Updated 2026-12-05 21:29 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: A Mi Manera (Comme D&#x27;Habitude) — Gipsy Kings — Gipsy Kings. Recently played: A Mi Manera (Comme D&#x27;Habitude), Bleed, Here I Am, In-Between, leichter//kälter. On repeat: Morning Light, everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score], Across the Sea, THE WAY HOME. Top artists: Die drei ???, Bassvictim, Bladee, Tigers Jaw, Ecco2k. Updated 2026-12-06 02:37 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
