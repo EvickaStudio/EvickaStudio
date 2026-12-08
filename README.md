@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Feel to Safe — Vialice — Talk When Were Okay, Pt.1. Recently played: Feel to Safe, Doppler, Filthy, Hearts That Run, Together Forever. On repeat: everything is scary, Morning Light, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score], Across the Sea, THE WAY HOME. Top artists: Die drei ???, Bassvictim, Bladee, Tigers Jaw, Ecco2k. Updated 2026-12-07 23:16 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: ich bin froh, dass ich so bin — RYLO — ich bin froh, dass ich so bin. Recently played: ich bin froh, dass ich so bin, PLANET, WORLD AWAY, gloria, Tangerine - Remaster. On repeat: everything is scary, Morning Light, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score], Across the Sea, THE WAY HOME. Top artists: Die drei ???, Bassvictim, Bladee, Tigers Jaw, Ecco2k. Updated 2026-12-08 08:23 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
