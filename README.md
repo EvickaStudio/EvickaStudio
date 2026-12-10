@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Forty Hour Suit — Train Breaks Down — S/T. Recently played: Forty Hour Suit, Paint, Birds of a Feather, Safe In Your Skin / Where Am I?, dragon ball z budokai tenkaichi 4. On repeat: everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score], Morning Light, Across the Sea, THE WAY HOME. Top artists: Die drei ???, Bassvictim, Bladee, Tigers Jaw, Camping In Alaska. Updated 2026-12-09 18:53 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Hedonic Treadmill — Barker — Utility. Recently played: Hedonic Treadmill, Last Bloom, Tha, Fingerbib, Actium. On repeat: everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score], Across the Sea, Morning Light, THE WAY HOME. Top artists: Die drei ???, Bassvictim, Bladee, Tigers Jaw, Camping In Alaska. Updated 2026-12-10 07:59 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
