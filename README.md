@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: i&#x27;m already dead — meat computer — i&#x27;m already dead. Recently played: i&#x27;m already dead, Calcium, finally, i&#x27;m so thankful i didn&#x27;t end up with what i thought i wanted, I Don&#x27;t Care. On repeat: everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score], Across the Sea, THE WAY HOME, Verschwommen x Von hier an blind. Top artists: Die drei ???, Bassvictim, Bladee, Tigers Jaw, Camping In Alaska. Updated 2026-12-11 01:13 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Loud (feat. Longus Mongus) — BHZ, Monk, Longus Mongus — Hellwach. Recently played: Loud (feat. Longus Mongus), Play Em Like Atari, du bleibst gleich quickscope, Another High, du denkst an mich. On repeat: everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard) [From GTAVI: Original Score], Across the Sea, THE WAY HOME, Verschwommen x Von hier an blind. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Snow Strippers. Updated 2026-12-11 16:24 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
