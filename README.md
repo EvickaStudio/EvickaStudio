@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: One Day — Take Care — Agony. Recently played: One Day, It&#x27;s All My Fault, All I Need Is To Feel Like Someone Could Love Me, Fall For You, Destroy Me From The Inside Out. On repeat: everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), Across the Sea, Verschwommen x Von hier an blind, White Flag. Top artists: Bassvictim, Bladee, Die drei ???, Tigers Jaw, Snow Strippers. Updated 2026-12-13 13:41 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: 103 - Das Erbe des Meisterdiebes - Teil 35 — Die drei ??? — 103/Das Erbe des Meisterdiebes. Recently played: 103 - Das Erbe des Meisterdiebes - Teil 35, 103 - Das Erbe des Meisterdiebes - Teil 34, 103 - Das Erbe des Meisterdiebes - Teil 33, 103 - Das Erbe des Meisterdiebes - Teil 32, 103 - Das Erbe des Meisterdiebes - Teil 31. On repeat: everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), Across the Sea, Verschwommen x Von hier an blind, night or day. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Snow Strippers. Updated 2026-12-14 04:35 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
