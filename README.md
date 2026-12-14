@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: 103 - Das Erbe des Meisterdiebes - Teil 35 — Die drei ??? — 103/Das Erbe des Meisterdiebes. Recently played: 103 - Das Erbe des Meisterdiebes - Teil 35, 103 - Das Erbe des Meisterdiebes - Teil 34, 103 - Das Erbe des Meisterdiebes - Teil 33, 103 - Das Erbe des Meisterdiebes - Teil 32, 103 - Das Erbe des Meisterdiebes - Teil 31. On repeat: everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), Across the Sea, Verschwommen x Von hier an blind, night or day. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Snow Strippers. Updated 2026-12-14 04:35 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: Rot — Dead Calm, someone you can call — Accept. Recently played: Sink, Jemma, Understand, The Knife, Oh My God. On repeat: everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), Verschwommen x Von hier an blind, night or day, All Night Long (All Night) - Single Version. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Snow Strippers. Updated 2026-12-14 21:36 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
