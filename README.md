@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: Rot — Dead Calm, someone you can call — Accept. Recently played: Sink, Jemma, Understand, The Knife, Oh My God. On repeat: everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), Verschwommen x Von hier an blind, night or day, All Night Long (All Night) - Single Version. Top artists: Bassvictim, Die drei ???, Bladee, Tigers Jaw, Snow Strippers. Updated 2026-12-14 21:36 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: leaving tonight — Midrift — Dissociated. Recently played: the rodents&#x27; discussions, its you, eternal, love is suicide, im your dog. On repeat: Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), everything is scary, Verschwommen x Von hier an blind, night or day, All Night Long (All Night) - Single Version. Top artists: Die drei ???, Bassvictim, Bladee, Tigers Jaw, Dead Calm. Updated 2026-12-15 15:42 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
