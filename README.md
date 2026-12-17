@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Es wird bald vorbei sein (Allein sein) — Kilian Knight — Es wird bald vorbei sein (Allein sein). Recently played: Es wird bald vorbei sein (Allein sein), pflaster, Folk Song, Meine Hände sind im Feuer - Die Sterne Remix, risking all and everything. On repeat: Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), everything is scary, night or day, All Night Long (All Night) - Single Version, Verschwommen x Von hier an blind. Top artists: Bassvictim, Bladee, Die drei ???, Snow Strippers, Dead Calm. Updated 2026-12-17 00:02 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Es wird bald vorbei sein (Allein sein) — Kilian Knight — Es wird bald vorbei sein (Allein sein). Recently played: Es wird bald vorbei sein (Allein sein), pflaster, Folk Song, Meine Hände sind im Feuer - Die Sterne Remix, risking all and everything. On repeat: Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), everything is scary, night or day, All Night Long (All Night) - Single Version, Verschwommen x Von hier an blind. Top artists: Bassvictim, Bladee, Die drei ???, Snow Strippers, Dead Calm. Updated 2026-12-17 05:44 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
