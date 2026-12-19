@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: What Now ? — fakemink — What Now ?. Recently played: What Now ?, Starting Over, mole, die sterne sind fast so schön wie du, Sugar World. On repeat: Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), All Night Long (All Night) - Single Version, night or day, with you, Sweat and Tears. Top artists: Die drei ???, Bladee, Bassvictim, Snow Strippers, luu. Updated 2026-12-19 19:31 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: What Now ? — fakemink — What Now ?. Recently played: What Now ?, Starting Over, mole, die sterne sind fast so schön wie du, Sugar World. On repeat: Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), All Night Long (All Night) - Single Version, night or day, with you, Sweat and Tears. Top artists: Die drei ???, Bladee, Bassvictim, Snow Strippers, luu. Updated 2026-12-19 22:31 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
