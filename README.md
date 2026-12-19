@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: Just How It Is — Sodomland — 61. Recently played: Blood, borderline, nothing matters more than love, Endings, Marry Kiss Kill. On repeat: Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), night or day, All Night Long (All Night) - Single Version, everything is scary, with you. Top artists: Bladee, Die drei ???, Bassvictim, Snow Strippers, Dead Calm. Updated 2026-12-18 21:27 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Eyes in London — Felix Lee — Glamour. Recently played: Eyes in London, PARTY LIFE, brb + Europa flip, Defense Mechanism, And The Grass Whispers Softly If You Listen To. On repeat: Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), night or day, All Night Long (All Night) - Single Version, everything is scary, with you. Top artists: Bladee, Die drei ???, Bassvictim, Snow Strippers, Dead Calm. Updated 2026-12-19 00:48 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
