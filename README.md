@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: Animal — Juniper Fields, User2222 — Late Night Fantasies. Recently played: Electronic Eyes - HORNET Re:mix, Sweat and Tears, history demo, All Night Long (All Night) - Single Version, through - Remastered. On repeat: Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), night or day, All Night Long (All Night) - Single Version, everything is scary, with you. Top artists: Bladee, Die drei ???, Bassvictim, Snow Strippers, Dead Calm. Updated 2026-12-19 11:16 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: cut ma fce pt. 2 — 03osc — deleted_filez 03. Recently played: eugh!, deadinside&lt;/3, hotel delirium (I), A Better Way To A Broken Heart, Here&#x27;s my review: suck my fat cloud!. On repeat: Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), All Night Long (All Night) - Single Version, night or day, with you, Sweat and Tears. Top artists: Die drei ???, Bladee, Bassvictim, Snow Strippers, luu. Updated 2026-12-19 15:58 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
