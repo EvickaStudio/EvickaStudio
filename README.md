@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: U — The Hellp — LL. Recently played: U, vesselera - SILICONE VALLEY: re, ill wake for you.) 2023, Luctus Mane (Snow Strippers Remix), Wedbecute 4evr. On repeat: Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), All Night Long (All Night) - Single Version, night or day, with you, Sweat and Tears. Top artists: Die drei ???, Bladee, Bassvictim, Levi Ryan, luu. Updated 2026-12-20 23:51 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: U — The Hellp — LL. Recently played: U, vesselera - SILICONE VALLEY: re, ill wake for you.) 2023, Luctus Mane (Snow Strippers Remix), Wedbecute 4evr. On repeat: Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), All Night Long (All Night) - Single Version, night or day, with you, Sweat and Tears. Top artists: Die drei ???, Bladee, Bassvictim, Levi Ryan, luu. Updated 2026-12-21 03:20 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
