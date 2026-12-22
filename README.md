@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Dieser kleine Junge — Brown-Eyes White Boy — Metanarkose. Recently played: Dieser kleine Junge, Für immer Frühling, Poser, history demo, history demo. On repeat: Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), All Night Long (All Night) - Single Version, night or day, with you, Sweat and Tears. Top artists: Die drei ???, Bladee, Bassvictim, Levi Ryan, luu. Updated 2026-12-22 16:21 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: moments that i want to keep — mint — evilthorns. Recently played: moments that i want to keep, Day of Camouflage, all across the world, with you, Animal. On repeat: All Night Long (All Night) - Single Version, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), night or day, with you, Sweat and Tears. Top artists: Die drei ???, Bladee, Bassvictim, Levi Ryan, luu. Updated 2026-12-22 21:36 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
