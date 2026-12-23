@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: everything is scary — meat computer — everything is scary. Recently played: everything is scary, moments that i want to keep, Day of Camouflage, all across the world, with you. On repeat: All Night Long (All Night) - Single Version, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), night or day, with you, Sweat and Tears. Top artists: Die drei ???, Bladee, Bassvictim, Levi Ryan, Sodomland. Updated 2026-12-23 01:44 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: everything is scary — meat computer — everything is scary. Recently played: everything is scary, moments that i want to keep, Day of Camouflage, all across the world, with you. On repeat: All Night Long (All Night) - Single Version, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), night or day, with you, Sweat and Tears. Top artists: Die drei ???, Bassvictim, Bladee, Levi Ryan, Sodomland. Updated 2026-12-23 07:52 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
