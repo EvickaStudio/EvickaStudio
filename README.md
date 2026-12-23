@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: Across the Sea — hadashi — Across the Sea. Recently played: Loveless Animal, Lawless Criminal, everything is scary, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; The Lizard Wizard), All Night Long (All Night) - Single Version, through - Remastered. On repeat: All Night Long (All Night) - Single Version, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), night or day, history demo, with you. Top artists: Die drei ???, Bassvictim, Bladee, Levi Ryan, Sodomland. Updated 2026-12-23 15:23 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: Forever — Alex G — Trick. Recently played: born again, Polaris, Life Glows On, Know My Name, Ivy. On repeat: All Night Long (All Night) - Single Version, Flower In A Hurricane (feat. Tame Impala, SZA, King Gizzard &amp; the Lizard Wizard), history demo, night or day, with you. Top artists: Die drei ???, Bassvictim, Bladee, Levi Ryan, Dead Calm. Updated 2026-12-23 20:48 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
