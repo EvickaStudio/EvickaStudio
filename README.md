@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Tvi — Primer — Novelty. Recently played: Tvi, Coach, Basilica, I Hate This Place, The Heights. On repeat: All Night Long (All Night) - Single Version, history demo, night or day, with you, Sweat and Tears. Top artists: Die drei ???, Bassvictim, Bladee, luu, Levi Ryan. Updated 2026-12-25 00:33 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: anything — Adrianne Lenker — songs. Recently played: anything, Tvi, Coach, Basilica, I Hate This Place. On repeat: All Night Long (All Night) - Single Version, history demo, night or day, with you, Sweat and Tears. Top artists: Die drei ???, Bassvictim, Bladee, luu, Levi Ryan. Updated 2026-12-25 06:57 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
