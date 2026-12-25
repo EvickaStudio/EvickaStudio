@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: nothing last 4ever — Rebzyyx, syris — nothing last 4ever. Recently played: jeans unten, nur das eine mal, comeback d9 prime era, ecstacy - slowed, When the Sun Hits. On repeat: All Night Long (All Night) - Single Version, history demo, night or day, with you, Sweat and Tears. Top artists: Die drei ???, Bassvictim, Bladee, luu, Levi Ryan. Updated 2026-12-25 20:05 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Reality Surf — Bladee — 333. Recently played: Reality Surf, knife 2 school, Berlin Hardcore, wanna see u run, Television / So Far So Good. On repeat: All Night Long (All Night) - Single Version, history demo, night or day, with you, Sweat and Tears. Top artists: Die drei ???, Bassvictim, Bladee, luu, Levi Ryan. Updated 2026-12-25 23:56 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
