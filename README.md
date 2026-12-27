@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: self-harm was not necessary — aak3 — self-harm was not necessary. Recently played: Lost, Subterranean Loner, Perpetual Descent, Restlessness, Lvstlove. On repeat: history demo, with you, night or day, Sweat and Tears, All Night Long (All Night) - Single Version. Top artists: Die drei ???, Bassvictim, Bladee, luu, Levi Ryan. Updated 2026-12-27 17:06 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: Mr Vain — S3RL, Tamika — Mr Vain. Recently played: always pick u - sped up, After Dark, Wooden Girl, wish I didnt kno her ##biblemusic, Saw. On repeat: history demo, with you, night or day, Sweat and Tears, All Night Long (All Night) - Single Version. Top artists: Die drei ???, Bassvictim, Bladee, luu, Levi Ryan. Updated 2026-12-27 21:25 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
