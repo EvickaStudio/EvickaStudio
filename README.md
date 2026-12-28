@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Jealous — Eyedress — Let&#x27;s Skip to the Wedding. Recently played: Jealous, Passive And Plastic, Outro, Ptolemy, ich wollte gar nicht sein, wer ich gerade bin. On repeat: history demo, with you, night or day, Sweat and Tears, Day of Camouflage. Top artists: Bassvictim, Bladee, Die drei ???, luu, Levi Ryan. Updated 2026-12-28 08:34 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: lieblingspferd — pink luu, Kroka Koka, xtatus — lieblingspferd. Recently played: KLUg, Crazy, time keeps flying by, Lipgloss, i crave u. On repeat: history demo, with you, night or day, Sweat and Tears, Day of Camouflage. Top artists: Bassvictim, Levi Ryan, Bladee, Die drei ???, Edwin Rosen. Updated 2026-12-28 19:25 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
