@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: lieblingspferd — pink luu, Kroka Koka, xtatus — lieblingspferd. Recently played: KLUg, Crazy, time keeps flying by, Lipgloss, i crave u. On repeat: history demo, with you, night or day, Sweat and Tears, Day of Camouflage. Top artists: Bassvictim, Levi Ryan, Bladee, Die drei ???, Edwin Rosen. Updated 2026-12-28 19:25 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: richtig scharfe klinge — pink luu, Lytra — 0800-111-0-111. Recently played: richtig scharfe klinge, transluzid, engel&gt;_&lt;, panikattacke, cuter as a corpse. On repeat: history demo, with you, night or day, Sweat and Tears, Day of Camouflage. Top artists: Bassvictim, Levi Ryan, Bladee, Die drei ???, Edwin Rosen. Updated 2026-12-29 02:32 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
