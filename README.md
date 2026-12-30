@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: klinik — blombi19 — herzkasper. Recently played: klinik, Choices, AZTA-KEL #gyaan *godlin* 2222222222223 (AATUM), was kann ich tun?, nodding off. On repeat: history demo, with you, Sweat and Tears, Day of Camouflage, through - 2022 Remastered. Top artists: Levi Ryan, Bassvictim, luu, Die drei ???, Edwin Rosen. Updated 2026-12-30 03:14 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: klinik — blombi19 — herzkasper. Recently played: klinik, Choices, AZTA-KEL #gyaan *godlin* 2222222222223 (AATUM), was kann ich tun?, nodding off. On repeat: history demo, with you, Sweat and Tears, Day of Camouflage, through - 2022 Remastered. Top artists: Levi Ryan, Bassvictim, luu, Die drei ???, Edwin Rosen. Updated 2026-12-30 10:47 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
