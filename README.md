@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: Joker — Ms* Gloom — J is for Joon. Recently played: Not Now, wake me up, Electronica, envy, rotten. On repeat: history demo, with you, Sweat and Tears, anything, Day of Camouflage. Top artists: Levi Ryan, Bassvictim, luu, Die drei ???, Edwin Rosen. Updated 2026-12-31 11:46 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: marian dogma — Levi Ryan — marian dogma. Recently played: The Science of Giving In (Part I), As I Break Apart, to ashes to stones, Playground, finding god in the cut. On repeat: history demo, with you, Sweat and Tears, anything, Day of Camouflage. Top artists: Levi Ryan, Bassvictim, luu, Die drei ???, Edwin Rosen. Updated 2026-12-31 19:17 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
