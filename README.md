@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: marian dogma — Levi Ryan — marian dogma. Recently played: The Science of Giving In (Part I), As I Break Apart, to ashes to stones, Playground, finding god in the cut. On repeat: history demo, with you, Sweat and Tears, anything, Day of Camouflage. Top artists: Levi Ryan, Bassvictim, luu, Die drei ???, Edwin Rosen. Updated 2026-12-31 19:17 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: meine grosse liebe — pink luu, xofilo — meine grosse liebe. Recently played: meine grosse liebe, Velociraptor, MISA &amp; LIGHT, Black Out Days (Stay Away), anything. On repeat: history demo, with you, Sweat and Tears, anything, Day of Camouflage. Top artists: Levi Ryan, Bassvictim, luu, Die drei ???, Edwin Rosen. Updated 2027-01-01 00:50 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
