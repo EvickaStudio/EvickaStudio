@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: METAMORPHOSIS — INTERWORLD — METAMORPHOSIS. Recently played: METAMORPHOSIS, allein allein, The Word 2, st3rbe nuR Für diChh+, töt ich heute :. On repeat: history demo, with you, anything, Sweat and Tears, Day of Camouflage. Top artists: Levi Ryan, Bassvictim, luu, Die drei ???, Edwin Rosen. Updated 2027-01-01 16:14 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: Bbyimweird2 — Capoxxo — Bbyimweird2. Recently played: survived, SPIRIT, free now, facetune, Ch.5 Gush. On repeat: history demo, with you, anything, Sweat and Tears, Day of Camouflage. Top artists: Levi Ryan, Bassvictim, luu, Die drei ???, Bladee. Updated 2027-01-01 22:16 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
