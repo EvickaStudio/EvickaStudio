@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Now playing: Bbyimweird2 — Capoxxo — Bbyimweird2. Recently played: survived, SPIRIT, free now, facetune, Ch.5 Gush. On repeat: history demo, with you, anything, Sweat and Tears, Day of Camouflage. Top artists: Levi Ryan, Bassvictim, luu, Die drei ???, Bladee. Updated 2027-01-01 22:16 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: March Meant — User2222, Juniper Fields — March Meant. Recently played: March Meant, So Fuckin Based, deep end, Feel The Light, hounds. On repeat: history demo, with you, anything, Sweat and Tears, Day of Camouflage. Top artists: Levi Ryan, Bassvictim, luu, Die drei ???, Bladee. Updated 2027-01-02 02:47 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
