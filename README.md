@@ -53,7 +53,7 @@
 <a href="https://open.spotify.com/user/31xkpymn33fztnbr3qpmns7j3gaq">
 <picture>
 <source media="(max-width: 600px)" srcset="assets/generated/spotify-mobile.svg" />
-<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: March Meant — User2222, Juniper Fields — March Meant. Recently played: March Meant, So Fuckin Based, deep end, Feel The Light, hounds. On repeat: history demo, with you, anything, Sweat and Tears, Day of Camouflage. Top artists: Levi Ryan, Bassvictim, luu, Die drei ???, Bladee. Updated 2027-01-02 09:46 UTC." width="100%" />
+<img src="assets/generated/spotify.svg" alt="Spotify. Not playing right now. Last played: Jedesmal — kevin — Jedesmal. Recently played: Jedesmal, Psychological Warfare, Letting A New Day Begin pt2, Keine Lovesongs, Water Gun. On repeat: anything, history demo, with you, Sweat and Tears, Day of Camouflage. Top artists: Levi Ryan, Bassvictim, luu, Die drei ???, Edwin Rosen. Updated 2027-01-02 16:42 UTC." width="100%" />
 </picture>
 </a>
 <!-- SPOTIFY-END -->
